@@ -1899,5 +1899,59 @@
    "400": "assets/r/pos-till-400.webp",
    "800": "assets/r/pos-till-800.webp"
   }
+ },
+ "assets/kd/15280.jpg": {
+  "h": 1000,
+  "w": 1000,
+  "webp": {
+   "1000": "assets/r/kd/15280-1000.webp",
+   "400": "assets/r/kd/15280-400.webp",
+   "800": "assets/r/kd/15280-800.webp"
+  }
+ },
+ "assets/kd/15056.jpg": {
+  "h": 1000,
+  "w": 1000,
+  "webp": {
+   "1000": "assets/r/kd/15056-1000.webp",
+   "400": "assets/r/kd/15056-400.webp",
+   "800": "assets/r/kd/15056-800.webp"
+  }
+ },
+ "assets/kd/11594.jpg": {
+  "h": 1000,
+  "w": 1000,
+  "webp": {
+   "1000": "assets/r/kd/11594-1000.webp",
+   "400": "assets/r/kd/11594-400.webp",
+   "800": "assets/r/kd/11594-800.webp"
+  }
+ },
+ "assets/kd/11801.jpg": {
+  "h": 1000,
+  "w": 1000,
+  "webp": {
+   "1000": "assets/r/kd/11801-1000.webp",
+   "400": "assets/r/kd/11801-400.webp",
+   "800": "assets/r/kd/11801-800.webp"
+  }
+ },
+ "assets/kd/11138.jpg": {
+  "h": 1000,
+  "w": 1000,
+  "webp": {
+   "1000": "assets/r/kd/11138-1000.webp",
+   "400": "assets/r/kd/11138-400.webp",
+   "800": "assets/r/kd/11138-800.webp"
+  }
+ },
+ "assets/kd/70685.jpg": {
+  "h": 1000,
+  "w": 1000,
+  "webp": {
+   "1000": "assets/r/kd/70685-1000.webp",
+   "400": "assets/r/kd/70685-400.webp",
+   "800": "assets/r/kd/70685-800.webp"
+  }
  }
 }
