@@ -1953,5 +1953,14 @@
    "400": "assets/r/kd/70685-400.webp",
    "800": "assets/r/kd/70685-800.webp"
   }
+ },
+ "assets/kd/11646.jpg": {
+  "h": 1000,
+  "w": 1000,
+  "webp": {
+   "1000": "assets/r/kd/11646-1000.webp",
+   "400": "assets/r/kd/11646-400.webp",
+   "800": "assets/r/kd/11646-800.webp"
+  }
  }
 }
